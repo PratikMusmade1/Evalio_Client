@@ -1,0 +1,111 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-primary: #0f1117;
+  --bg-secondary: #161b27;
+  --bg-card: #1a2035;
+  --bg-hover: #1e2640;
+  --border: #2a3350;
+  --border-light: #334070;
+
+  --text-primary: #e8eaf0;
+  --text-secondary: #8892b0;
+  --text-muted: #546080;
+
+  --cognitive: #4f8ef7;
+  --cognitive-bg: rgba(79, 142, 247, 0.12);
+  --cognitive-border: rgba(79, 142, 247, 0.3);
+
+  --affective: #f05c7a;
+  --affective-bg: rgba(240, 92, 122, 0.12);
+  --affective-border: rgba(240, 92, 122, 0.3);
+
+  --psychomotor: #34c997;
+  --psychomotor-bg: rgba(52, 201, 151, 0.12);
+  --psychomotor-border: rgba(52, 201, 151, 0.3);
+
+  --accent: #4f8ef7;
+  --accent-hover: #3a7ae8;
+  --success: #34c997;
+  --warning: #f5a623;
+  --danger: #f05c7a;
+
+  --font-main: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-hover: #f1f5f9;
+  --border: #e2e8f0;
+  --border-light: #cbd5e1;
+
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  --cognitive: #2563eb;
+  --cognitive-bg: rgba(37, 99, 235, 0.1);
+  --cognitive-border: rgba(37, 99, 235, 0.2);
+
+  --affective: #dc2626;
+  --affective-bg: rgba(220, 38, 38, 0.1);
+  --affective-border: rgba(220, 38, 38, 0.2);
+
+  --psychomotor: #059669;
+  --psychomotor-bg: rgba(5, 150, 105, 0.1);
+  --psychomotor-border: rgba(5, 150, 105, 0.2);
+
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --success: #059669;
+  --warning: #d97706;
+  --danger: #dc2626;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100%;
+}
+
+input, textarea, button, select {
+  font-family: var(--font-main);
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 3px; }
+
+a { text-decoration: none; color: inherit; }
+
+button { cursor: pointer; border: none; outline: none; }
+input, textarea { outline: none; border: none; }
